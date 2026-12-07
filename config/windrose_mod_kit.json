@@ -1,0 +1,7 @@
+{
+  "package": "windrose-mod-kit",
+  "target": "Windrose",
+  "version": "v3.3.1",
+  "arch": "x86_64",
+  "salt": "13226d"
+}
