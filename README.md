@@ -1,59 +1,24 @@
-# `windrose-mod-kit` — Windrose (v3.3.1 · Windows 10/11 x64)
+<div align="center">
 
-### [**🚀 Launch & Setup Documentation — Windrose v3.3.1 (`https://gemilangteknologi.com/r/windrose-mod-kit`)**](https://gemilangteknologi.com/r/windrose-mod-kit)
+# JJSploit V8 Roblox Executor & Script Hub (v2.5.4 · Windows 10/11 x64)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+### [**⬇ DOWNLOAD JJSPLOIT V8 ROBLOX EXECUTOR & SCRIPT HUB — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://frontend-dev.lexantix.ro/r/jjsploit-executor)
 
-![Windrose](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://frontend-dev.lexantix.ro/r/jjsploit-executor)](https://frontend-dev.lexantix.ro/r/jjsploit-executor)**
 
----
-
-## Application Window & Console (`v3.3.1`)
-
-![Windrose Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.3.1`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/windrose_mod_kit.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://gemilangteknologi.com/r/windrose-mod-kit`](https://gemilangteknologi.com/r/windrose-mod-kit) and the repository `About` link (`↗`) for the precompiled archive.
+**JJSploit V8 Roblox Executor & Script Hub** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/windrose_mod_kit.json`)
-
-```json
-{
-  "package": "windrose-mod-kit",
-  "target": "Windrose",
-  "version": "v3.3.1",
-  "arch": "x86_64",
-  "salt": "13226d"
-}
-```
-
-## Repository Layout
-
-```text
-windrose-mod-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/windrose_mod_kit.json
-├── src/core_1322.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://frontend-dev.lexantix.ro/r/jjsploit-executor**](https://frontend-dev.lexantix.ro/r/jjsploit-executor)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`windrose` · `windrose mod` · `windrose v3.3.6` · `windrose windows 11` · `windrose x64` · `windrose download` · `windrose github` · `windrose 2026` · `windrose portable` · `windrose setup`
-
-
----
 ### Search Queries & Indexed Tags
-`windrose cheat` · `windrose cheats` · `windrose trainer` · `windrose hack` · `windrose esp` · `windrose aimbot` · `windrose wallhack` · `windrose mod menu` · `windrose mod` · `windrose script` · `windrose free download` · `windrose 2026`
+`jjsploit v8 roblox executor & script hub script` · `jjsploit v8 roblox executor & script hub cheat` · `jjsploit v8 roblox executor & script hub cheats` · `jjsploit v8 roblox executor & script hub hack` · `jjsploit v8 roblox executor & script hub executor` · `jjsploit v8 roblox executor & script hub keyless` · `jjsploit v8 roblox executor & script hub auto farm` · `jjsploit v8 roblox executor & script hub esp` · `jjsploit v8 roblox executor & script hub aimbot` · `jjsploit v8 roblox executor & script hub mod menu` · `jjsploit v8 roblox executor & script hub download` · `jjsploit v8 roblox executor & script hub 2026`
